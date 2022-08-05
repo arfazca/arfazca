@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Arfaz Hussain! I am an aspiring Software Engineer based in Victoria, British Columbia!
 - 🏫 I'm currently on my second year Software Engineering (BSEng) program at University of Victoria (UVic).
-- 🌱 I recently finished a course on 'Data Structures and Algorithms' based in Java and will be taking more courses on Algorithms based on Data Structures hopefully during the next couple of semesters.
-- 💞️ I’m looking to collaborate on any side projects, from small to large-scale and am willing to learn from it!
+- 🌱 I recently finished the course CSC 111 (Fundamentals of Programming l), CSC 115 (Fundamentals of Programming ll) and is currently taking SENG 265 (Software Development Methods) and CSC 225 (Algorithm and Data Structures).
+- 💞️ I’m looking to collaborate on any small to large-scale projects!
 - 📫 How to reach me: Email <arfazhussain@uvic.ca>; Phone: (000)-000-0000
 
 <!---
