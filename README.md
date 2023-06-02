@@ -41,6 +41,7 @@
             </td>
             <td colspan=2>
               <ul>Email: arfazhussain@uvic.ca</ul>
+              <ul>Phone: (000) 000-0000</ul>
             </td>
         </tr>
         <tr>
