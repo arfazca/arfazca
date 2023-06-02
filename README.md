@@ -29,7 +29,7 @@
             </td>
         </tr>
         <tr>
-            <td colspan="2">
+            <td colspan="2" align="center">
                 (000) 000-0000
             </td>
         </tr>
