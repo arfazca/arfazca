@@ -2,7 +2,7 @@
 
 The sky over the banner today, hour by hour. Times are Pacific (MST).
 
-**Now · 10:50–11:00** · Storming, with a downpour and lightning until 11:07, then the storm moves on, still raining.
+**Now · 11:00–11:10** · Storming, with a downpour and lightning until 11:07, then the storm moves on, still raining.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
@@ -63,7 +63,7 @@ Dry for 8 h 47 min, wet for 15 h 13 min. Rain comes through 13 times, the longes
 | **10:15** | storm | Turns into a storm: downpour and lightning | 19 min |
 | **10:34** | rain | The storm moves on, still raining | 13 min |
 | **10:47** ← now | storm | Turns into a storm: downpour and lightning | 20 min |
-| **11:07** | rain | The storm moves on, still raining | 19 min |
+| **11:07** ← now | rain | The storm moves on, still raining | 19 min |
 | **11:26** | drizzle | Eases back to a drizzle | 16 min |
 | **11:42** | rain | Picks up into steady rain | 10 min |
 | **11:52** | storm | Turns into a storm: downpour and lightning | 11 min |
