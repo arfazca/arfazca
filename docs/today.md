@@ -2,7 +2,7 @@
 
 The sky over the banner today, hour by hour. Times are Pacific (MST).
 
-**Now · 15:00–15:10** · Drizzling until 15:15, then the drizzle stops but it stays overcast.
+**Now · 15:10–15:20** · Drizzling until 15:15, then the drizzle stops but it stays overcast.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
@@ -84,7 +84,7 @@ Dry for 8 h 47 min, wet for 15 h 13 min. Rain comes through 13 times, the longes
 | **14:29** | storm | Turns into a storm: downpour and lightning | 10 min |
 | **14:39** | rain | The storm moves on, still raining | 19 min |
 | **14:58** ← now | drizzle | Eases back to a drizzle | 17 min |
-| **15:15** | overcast | The drizzle stops but it stays overcast | 16 min |
+| **15:15** ← now | overcast | The drizzle stops but it stays overcast | 16 min |
 | **15:31** | clear | Clears up; stars and moon are back | 16 min |
 | **15:47** | overcast | Clouds roll in and the stars go | 11 min |
 | **15:58** | clear | Clears up; stars and moon are back | 17 min |
