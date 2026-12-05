@@ -2,7 +2,7 @@
 
 The sky over the banner today, hour by hour. Times are Pacific (MST).
 
-**Now · 12:30–12:40** · Raining steadily until 12:40, then it eases back to a drizzle.
+**Now · 12:40–12:50** · Drizzling until 13:00, then it picks up into steady rain.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
@@ -74,8 +74,8 @@ Dry for 8 h 47 min, wet for 15 h 13 min. Rain comes through 13 times, the longes
 |:--|:--|:--|--:|
 | **12:03** | rain | The storm moves on, still raining | 13 min |
 | **12:16** | drizzle | Eases back to a drizzle | 13 min |
-| **12:29** ← now | rain | Picks up into steady rain | 11 min |
-| **12:40** | drizzle | Eases back to a drizzle | 20 min |
+| **12:29** | rain | Picks up into steady rain | 11 min |
+| **12:40** ← now | drizzle | Eases back to a drizzle | 20 min |
 | **13:00** | rain | Picks up into steady rain | 19 min |
 | **13:19** | drizzle | Eases back to a drizzle | 17 min |
 | **13:36** | rain | Picks up into steady rain | 14 min |
