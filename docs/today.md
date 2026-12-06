@@ -2,7 +2,7 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 5:10 AM** · Drizzling for a few more minutes, then it picks up into steady rain.
+**Now, 5:20 AM** · Raining steadily for a few more minutes, then it eases back to a drizzle.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
