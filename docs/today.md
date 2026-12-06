@@ -2,7 +2,7 @@
 
 The sky over the banner today, hour by hour. Times are Pacific (MST).
 
-**Now · 01:50–02:00** · Clear until 01:58, then clouds roll in and the stars go.
+**Now · 02:00–02:10** · Overcast until 02:17, then a snow shower blows through.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
