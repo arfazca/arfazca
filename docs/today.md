@@ -2,7 +2,7 @@
 
 The sky over the banner today, hour by hour. Times are Pacific (MST).
 
-**Now · 22:30–22:40** · Drizzling until 22:40, then it picks up into steady rain.
+**Now · 22:40–22:50** · Raining steadily until 22:56, then it turns into a storm.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
@@ -118,8 +118,8 @@ Dry for 8 h 47 min, wet for 15 h 13 min. Rain comes through 13 times, the longes
 | **21:38** | overcast | The drizzle stops but it stays overcast | 14 min |
 | **21:52** | drizzle | Rain clouds drift over and it starts to drizzle | 10 min |
 | **22:02** | overcast | The drizzle stops but it stays overcast | 20 min |
-| **22:22** ← now | drizzle | Rain clouds drift over and it starts to drizzle | 18 min |
-| **22:40** | rain | Picks up into steady rain | 16 min |
+| **22:22** | drizzle | Rain clouds drift over and it starts to drizzle | 18 min |
+| **22:40** ← now | rain | Picks up into steady rain | 16 min |
 | **22:56** | storm | Turns into a storm: downpour and lightning | 13 min |
 | **23:09** | rain | The storm moves on, still raining | 15 min |
 | **23:24** | drizzle | Eases back to a drizzle | 16 min |
