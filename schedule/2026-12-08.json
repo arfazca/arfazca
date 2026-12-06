@@ -12,19 +12,19 @@
    "start": 0,
    "end": 15,
    "state": "heavy",
-   "variant": 19
+   "variant": 10
   },
   {
    "start": 15,
    "end": 25,
    "state": "snow",
-   "variant": 19
+   "variant": 10
   },
   {
    "start": 25,
    "end": 43,
    "state": "flurries",
-   "variant": 19
+   "variant": 10
   },
   {
    "start": 43,
@@ -108,7 +108,7 @@
    "start": 216,
    "end": 230,
    "state": "showers",
-   "variant": 20
+   "variant": 11
   },
   {
    "start": 230,
@@ -180,67 +180,67 @@
    "start": 397,
    "end": 411,
    "state": "flurries",
-   "variant": 21
+   "variant": 12
   },
   {
    "start": 411,
    "end": 424,
    "state": "snow",
-   "variant": 21
+   "variant": 12
   },
   {
    "start": 424,
    "end": 443,
    "state": "heavy",
-   "variant": 21
+   "variant": 12
   },
   {
    "start": 443,
    "end": 458,
    "state": "snow",
-   "variant": 21
+   "variant": 12
   },
   {
    "start": 458,
    "end": 474,
    "state": "flurries",
-   "variant": 21
+   "variant": 12
   },
   {
    "start": 474,
    "end": 484,
    "state": "snow",
-   "variant": 21
+   "variant": 12
   },
   {
    "start": 484,
    "end": 501,
    "state": "heavy",
-   "variant": 21
+   "variant": 12
   },
   {
    "start": 501,
    "end": 511,
    "state": "snow",
-   "variant": 21
+   "variant": 12
   },
   {
    "start": 511,
    "end": 527,
    "state": "heavy",
-   "variant": 21
+   "variant": 12
   },
   {
    "start": 527,
    "end": 538,
    "state": "snow",
-   "variant": 21
+   "variant": 12
   },
   {
    "start": 538,
    "end": 552,
    "state": "flurries",
-   "variant": 21
+   "variant": 12
   },
   {
    "start": 552,
@@ -264,67 +264,67 @@
    "start": 599,
    "end": 612,
    "state": "flurries",
-   "variant": 22
+   "variant": 13
   },
   {
    "start": 612,
    "end": 629,
    "state": "snow",
-   "variant": 22
+   "variant": 13
   },
   {
    "start": 629,
    "end": 642,
    "state": "heavy",
-   "variant": 22
+   "variant": 13
   },
   {
    "start": 642,
    "end": 653,
    "state": "snow",
-   "variant": 22
+   "variant": 13
   },
   {
    "start": 653,
    "end": 667,
    "state": "heavy",
-   "variant": 22
+   "variant": 13
   },
   {
    "start": 667,
    "end": 685,
    "state": "snow",
-   "variant": 22
+   "variant": 13
   },
   {
    "start": 685,
    "end": 699,
    "state": "heavy",
-   "variant": 22
+   "variant": 13
   },
   {
    "start": 699,
    "end": 715,
    "state": "snowstorm",
-   "variant": 22
+   "variant": 13
   },
   {
    "start": 715,
    "end": 731,
    "state": "heavy",
-   "variant": 22
+   "variant": 13
   },
   {
    "start": 731,
    "end": 746,
    "state": "snow",
-   "variant": 22
+   "variant": 13
   },
   {
    "start": 746,
    "end": 764,
    "state": "flurries",
-   "variant": 22
+   "variant": 13
   },
   {
    "start": 764,
@@ -348,67 +348,67 @@
    "start": 812,
    "end": 831,
    "state": "flurries",
-   "variant": 23
+   "variant": 14
   },
   {
    "start": 831,
    "end": 843,
    "state": "snow",
-   "variant": 23
+   "variant": 14
   },
   {
    "start": 843,
    "end": 855,
    "state": "heavy",
-   "variant": 23
+   "variant": 14
   },
   {
    "start": 855,
    "end": 866,
    "state": "snowstorm",
-   "variant": 23
+   "variant": 14
   },
   {
    "start": 866,
    "end": 879,
    "state": "heavy",
-   "variant": 23
+   "variant": 14
   },
   {
    "start": 879,
    "end": 897,
    "state": "snowstorm",
-   "variant": 23
+   "variant": 14
   },
   {
    "start": 897,
    "end": 909,
    "state": "heavy",
-   "variant": 23
+   "variant": 14
   },
   {
    "start": 909,
    "end": 923,
    "state": "snowstorm",
-   "variant": 23
+   "variant": 14
   },
   {
    "start": 923,
    "end": 942,
    "state": "heavy",
-   "variant": 23
+   "variant": 14
   },
   {
    "start": 942,
    "end": 954,
    "state": "snow",
-   "variant": 23
+   "variant": 14
   },
   {
    "start": 954,
    "end": 972,
    "state": "flurries",
-   "variant": 23
+   "variant": 14
   },
   {
    "start": 972,
@@ -444,31 +444,31 @@
    "start": 1047,
    "end": 1067,
    "state": "showers",
-   "variant": 0
+   "variant": 15
   },
   {
    "start": 1067,
    "end": 1081,
    "state": "snow",
-   "variant": 0
+   "variant": 15
   },
   {
    "start": 1081,
    "end": 1095,
    "state": "heavy",
-   "variant": 0
+   "variant": 15
   },
   {
    "start": 1095,
    "end": 1114,
    "state": "snow",
-   "variant": 0
+   "variant": 15
   },
   {
    "start": 1114,
    "end": 1124,
    "state": "showers",
-   "variant": 0
+   "variant": 15
   },
   {
    "start": 1124,
@@ -480,55 +480,55 @@
    "start": 1135,
    "end": 1149,
    "state": "showers",
-   "variant": 1
+   "variant": 16
   },
   {
    "start": 1149,
    "end": 1161,
    "state": "snow",
-   "variant": 1
+   "variant": 16
   },
   {
    "start": 1161,
    "end": 1173,
    "state": "heavy",
-   "variant": 1
+   "variant": 16
   },
   {
    "start": 1173,
    "end": 1192,
    "state": "snowstorm",
-   "variant": 1
+   "variant": 16
   },
   {
    "start": 1192,
    "end": 1212,
    "state": "heavy",
-   "variant": 1
+   "variant": 16
   },
   {
    "start": 1212,
    "end": 1224,
    "state": "snowstorm",
-   "variant": 1
+   "variant": 16
   },
   {
    "start": 1224,
    "end": 1243,
    "state": "heavy",
-   "variant": 1
+   "variant": 16
   },
   {
    "start": 1243,
    "end": 1262,
    "state": "snow",
-   "variant": 1
+   "variant": 16
   },
   {
    "start": 1262,
    "end": 1275,
    "state": "flurries",
-   "variant": 1
+   "variant": 16
   },
   {
    "start": 1275,
@@ -552,55 +552,55 @@
    "start": 1317,
    "end": 1333,
    "state": "showers",
-   "variant": 2
+   "variant": 17
   },
   {
    "start": 1333,
    "end": 1348,
    "state": "snow",
-   "variant": 2
+   "variant": 17
   },
   {
    "start": 1348,
    "end": 1360,
    "state": "flurries",
-   "variant": 2
+   "variant": 17
   },
   {
    "start": 1360,
    "end": 1371,
    "state": "snow",
-   "variant": 2
+   "variant": 17
   },
   {
    "start": 1371,
    "end": 1382,
    "state": "heavy",
-   "variant": 2
+   "variant": 17
   },
   {
    "start": 1382,
    "end": 1399,
    "state": "snowstorm",
-   "variant": 2
+   "variant": 17
   },
   {
    "start": 1399,
    "end": 1411,
    "state": "heavy",
-   "variant": 2
+   "variant": 17
   },
   {
    "start": 1411,
    "end": 1430,
    "state": "snow",
-   "variant": 2
+   "variant": 17
   },
   {
    "start": 1430,
    "end": 1440,
    "state": "flurries",
-   "variant": 2
+   "variant": 17
   }
  ]
 }
