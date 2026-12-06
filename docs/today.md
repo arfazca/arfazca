@@ -2,7 +2,7 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 7:30 AM** · Leaves drifting down in a breeze in the morning mist for a few more minutes, then the breeze drops and the air goes still.
+**Now, 7:40 AM** · A still autumn spell in the morning mist until about 8:20 AM, then cloud covers the sky.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
