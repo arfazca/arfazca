@@ -2,7 +2,7 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 2:10 PM** · Raining, with thunder in the distance until about 2:30 PM, then the storm arrives overhead.
+**Now, 2:20 PM** · Raining, with thunder in the distance for a few more minutes, then the storm arrives overhead.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
