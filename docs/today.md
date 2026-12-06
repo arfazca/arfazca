@@ -2,7 +2,7 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 8:20 AM** · Overcast until about 8:40 AM, then it starts to drizzle.
+**Now, 8:30 AM** · Overcast for a few more minutes, then it starts to drizzle.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
