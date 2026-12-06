@@ -2,7 +2,7 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 2:30 AM** · Snowing steadily in a hard crosswind for a few more minutes, then it comes down heavier.
+**Now, 2:40 AM** · Snowing heavily in a hard crosswind for a few more minutes, then it turns into a snowstorm.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
