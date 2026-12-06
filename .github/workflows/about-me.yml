@@ -30,13 +30,14 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Check out the generated branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: generated
           path: gen
+          persist-credentials: false
 
       - name: Check out the renderer
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           repository: arfazca/banner
           ssh-key: ${{ secrets.BANNER_DEPLOY_KEY }}
@@ -51,32 +52,12 @@ jobs:
           python3 banner/about-me/build.py --gen gen --docs gen/docs --message "$RUNNER_TEMP/msg" $FORCE 2>/dev/null || { echo "build failed"; exit 1; }
 
       - name: Publish to the generated branch
-        working-directory: gen
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if git diff --staged --quiet; then echo "nothing changed"; exit 0; fi
-          git commit -q -F "$RUNNER_TEMP/msg"
-          for attempt in 1 2 3 4; do
-            git push -q origin HEAD:generated && exit 0
-            sleep $((attempt * 5))
-            git fetch -q --depth=50 origin generated
-            git rebase -q origin/generated
-          done
-          exit 1
-
-      - name: Squash the generated branch's history past a month of commits
-        working-directory: gen
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          count=$(gh api -i "repos/${{ github.repository }}/commits?sha=generated&per_page=1" | grep -i '^link:' | grep -oE 'page=[0-9]+>; rel="last"' | grep -oE '[0-9]+' || true)
-          if [ "${{ inputs.squash }}" != "true" ] && [ "${count:-1}" -le 4500 ]; then exit 0; fi
-          git fetch -q --depth=1 origin generated
-          tip=$(git rev-parse FETCH_HEAD)
-          root=$(git commit-tree "$tip^{tree}" -m "generated: history squashed (${count:-1} commits)")
-          git push -q --force-with-lease="refs/heads/generated:$tip" origin "${root}:refs/heads/generated" || echo "generated moved on; trying again next run"
+          SQUASH=""
+          if [ "${{ inputs.squash }}" = "true" ]; then SQUASH="--squash"; fi
+          python3 banner/about-me/publish.py --gen gen --message "$RUNNER_TEMP/msg" $SQUASH 2>/dev/null || { echo "publish failed"; exit 1; }
 
       - name: Keep the schedule switched on
         if: github.event_name == 'schedule'
