@@ -2,7 +2,7 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 7 AM** · A still autumn spell in the morning mist until about 7:20 AM, then a breeze picks up and the leaves start to fall.
+**Now, 7:10 AM** · A still autumn spell in the morning mist for a few more minutes, then a breeze picks up and the leaves start to fall.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
