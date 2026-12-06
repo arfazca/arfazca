@@ -2,11 +2,11 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 6:20 AM** · Overcast for a few more minutes, then rain clouds drift over and it starts to drizzle.
+**Now, 6:20 AM** · A still autumn spell in the morning mist for a few more minutes, then a breeze picks up and the leaves start to fall.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
   <img width="100%" alt="Today's weather through the day" src="https://arfazca-banner.arfazhussain.workers.dev/today-light.svg" />
 </picture>
 
-Rain overnight and through the morning, heavy at times, with some clear breaks and snow from about 2:15 AM that builds to a snowstorm and clears by 3:45 AM. Rain and thunderstorms in the afternoon, with a spell of snow from about 4:30 PM to 5 PM. Rain this evening, heavy at times.
+Clear skies to start the day. Autumn leaves begin to fall around 3:30 AM, with mist over the hills. Rain moves in around 8:40 AM, heavy at times. Thunderstorms follow from about 1:20 PM. Snow arrives around 7 PM.
