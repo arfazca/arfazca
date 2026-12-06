@@ -2,7 +2,7 @@
 
 The sky over the banner today, hour by hour. Times are Pacific (MST).
 
-**Now · 19:00–19:10** · Clear until 19:13, then clouds roll in and the stars go.
+**Now · 19:10–19:20** · Clear until 19:13, then clouds roll in and the stars go.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
@@ -105,7 +105,7 @@ Dry for 8 h 47 min, wet for 15 h 13 min. Rain comes through 13 times, the longes
 | **18:17** | drizzle | Eases back to a drizzle | 18 min |
 | **18:35** | overcast | The drizzle stops but it stays overcast | 20 min |
 | **18:55** ← now | clear | Clears up; stars and moon are back | 18 min |
-| **19:13** | overcast | Clouds roll in and the stars go | 20 min |
+| **19:13** ← now | overcast | Clouds roll in and the stars go | 20 min |
 | **19:33** | clear | Clears up; stars and moon are back | 13 min |
 | **19:46** | overcast | Clouds roll in and the stars go | 18 min |
 | **20:04** | clear | Clears up; stars and moon are back | 19 min |
