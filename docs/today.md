@@ -2,7 +2,7 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 7:20 AM** · Leaves drifting down in a breeze in the morning mist until about 7:40 AM, then the breeze drops and the air goes still.
+**Now, 7:30 AM** · Leaves drifting down in a breeze in the morning mist for a few more minutes, then the breeze drops and the air goes still.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
