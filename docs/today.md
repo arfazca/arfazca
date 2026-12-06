@@ -2,7 +2,7 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 3:30 AM** · A few flurries in a hard crosswind for a few more minutes, then the flurries stop but it stays overcast.
+**Now, 3:40 AM** · Overcast until about 4 AM, then rain clouds drift over and it starts to drizzle.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
