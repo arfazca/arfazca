@@ -2,7 +2,7 @@
 
 The sky over the banner today, hour by hour. Times are Pacific (MST).
 
-**Now · 01:40–01:50** · Snowing steadily (look: valley town) until 01:55, then it comes down heavier.
+**Now · 01:50–02:00** · Snowing steadily (look: valley town) until 01:55, then it comes down heavier.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
@@ -23,7 +23,7 @@ Dry for 5 h 50 min, rain for 6 h 48 min, snow for 11 h 22 min. Rain comes throug
 | **01:10** | snow | Eases back to steady snow | 16 min |
 | **01:26** | heavy snow | Comes down heavier, in big flakes | 12 min |
 | **01:38** ← now | snow | Eases back to steady snow | 17 min |
-| **01:55** | heavy snow | Comes down heavier, in big flakes | 18 min |
+| **01:55** ← now | heavy snow | Comes down heavier, in big flakes | 18 min |
 | **02:13** | snow | Eases back to steady snow | 16 min |
 | **02:29** | flurries | Thins out to a few flurries | 13 min |
 | **02:42** | overcast | The flurries stop but it stays overcast | 13 min |
