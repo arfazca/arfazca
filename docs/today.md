@@ -2,7 +2,7 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 3:20 AM** · Snowing steadily in a hard crosswind for a few more minutes, then it thins out to a few flurries.
+**Now, 3:30 AM** · A few flurries in a hard crosswind for a few more minutes, then the flurries stop but it stays overcast.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
