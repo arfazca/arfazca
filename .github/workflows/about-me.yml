@@ -6,7 +6,6 @@ on:
   push:
     branches: [main]
     paths:
-      - ".github/scripts/about-me/**"
       - ".github/workflows/about-me.yml"
   workflow_dispatch:
     inputs:
@@ -30,20 +29,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Check out main
-        uses: actions/checkout@v4
-
       - name: Check out the generated branch
         uses: actions/checkout@v4
         with:
           ref: generated
           path: gen
 
+      - name: Check out the renderer
+        uses: actions/checkout@v4
+        with:
+          repository: arfazca/banner
+          ssh-key: ${{ secrets.BANNER_DEPLOY_KEY }}
+          path: banner
+          sparse-checkout: about-me
+          persist-credentials: false
+
       - name: Build frames and swap in the current one
         run: |
           FORCE=""
           if [ "${{ github.event_name }}" = "push" ] || [ "${{ inputs.force }}" = "true" ]; then FORCE="--force"; fi
-          python3 .github/scripts/about-me/build.py --gen gen --docs gen/docs --message "$RUNNER_TEMP/msg" $FORCE
+          python3 banner/about-me/build.py --gen gen --docs gen/docs --message "$RUNNER_TEMP/msg" $FORCE 2>/dev/null || { echo "build failed"; exit 1; }
 
       - name: Publish to the generated branch
         working-directory: gen
