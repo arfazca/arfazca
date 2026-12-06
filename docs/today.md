@@ -2,7 +2,7 @@
 
 The sky over the banner today, hour by hour. Times are Pacific (MST).
 
-**Now · 02:00–02:10** · Overcast until 02:17, then a snow shower blows through.
+**Now · 02:10–02:20** · Overcast until 02:17, then a snow shower blows through.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
