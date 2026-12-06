@@ -1,0 +1,12 @@
+# Sunday, December 6, 2026
+
+Today's weather over the banner. All times are Pacific Time.
+
+**Now, 2:10 PM** · Raining, with thunder in the distance until about 2:30 PM, then the storm arrives overhead.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
+  <img width="100%" alt="Today's weather through the day" src="https://arfazca-banner.arfazhussain.workers.dev/today-light.svg" />
+</picture>
+
+Clear skies to start the day. Autumn leaves begin to fall around 3:30 AM, with mist over the hills. Rain moves in around 8:40 AM, heavy at times. Thunderstorms follow from about 1:20 PM. Snow arrives around 7 PM.
