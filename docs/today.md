@@ -2,7 +2,7 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 9:50 AM** · Pouring for a few more minutes, then it eases back to steady rain.
+**Now, 10 AM** · Raining steadily until about 10:30 AM, then it turns into a downpour.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
