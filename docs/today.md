@@ -2,7 +2,7 @@
 
 Today's weather over the banner. All times are Pacific Time.
 
-**Now, 3:50 AM** · Overcast for a few more minutes, then rain clouds drift over and it starts to drizzle.
+**Now, 4 AM** · Drizzling until about 4:20 AM, then it picks up into steady rain.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
