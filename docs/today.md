@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 8:50 PM Pacific Standard Time (PST)** · Snowing steadily in still air for a few more minutes, then it breaks up into passing snow showers.
+**Now, 9 PM Pacific Standard Time (PST)** · Snow showers passing through in still air until about 9:30 PM PST, then the showers merge into steady snow.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
