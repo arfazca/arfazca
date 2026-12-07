@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 7 AM Pacific Standard Time (PST)** · Leaves drifting down in a breeze in the morning mist for a few more minutes, then the breeze drops and the air goes still.
+**Now, 7:10 AM Pacific Standard Time (PST)** · A still autumn spell in the morning mist until about 7:40 AM PST, then a breeze picks up and the leaves start to fall.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
