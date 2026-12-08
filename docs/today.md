@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 12:10 PM Pacific Standard Time (PST)** · Raining steadily until about 12:40 PM PST, then it turns into a downpour.
+**Now, 12:20 PM Pacific Standard Time (PST)** · Raining steadily until about 12:40 PM PST, then it turns into a downpour.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
