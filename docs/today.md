@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 1:10 AM Pacific Standard Time (PST)** · Clear until about 1:30 AM PST, then some cloud drifts in.
+**Now, 1:20 AM Pacific Standard Time (PST)** · Clear for a few more minutes, then some cloud drifts in.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
