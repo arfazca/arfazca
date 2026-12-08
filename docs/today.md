@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 6 PM Pacific Standard Time (PST)** · Storming, with a downpour and lightning until about 6:30 PM PST, then the storm pulls back into the distance.
+**Now, 6:10 PM Pacific Standard Time (PST)** · Storming, with a downpour and lightning until about 6:30 PM PST, then the storm pulls back into the distance.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
