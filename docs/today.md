@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 3 PM Pacific Standard Time (PST)** · Raining steadily until about 3:30 PM PST, then thunder starts to rumble in the distance.
+**Now, 3:10 PM Pacific Standard Time (PST)** · Raining steadily until about 3:30 PM PST, then thunder starts to rumble in the distance.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
