@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 8:20 PM Pacific Standard Time (PST)** · Raining steadily for a few more minutes, then it eases back to a drizzle.
+**Now, 8:30 PM Pacific Standard Time (PST)** · Drizzling for a few more minutes, then the drizzle stops but it stays overcast.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
