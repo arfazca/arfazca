@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 9 PM Pacific Standard Time (PST)** · A few flurries in a hard crosswind until about 9:30 PM PST, then the flurries thicken into snow showers.
+**Now, 9:10 PM Pacific Standard Time (PST)** · A few flurries in a hard crosswind until about 9:30 PM PST, then the flurries thicken into snow showers.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
