@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 6:30 AM Pacific Standard Time (PST)** · A still autumn spell in the morning mist until about 7 AM PST, then a breeze picks up and the leaves start to fall.
+**Now, 6:40 AM Pacific Standard Time (PST)** · A still autumn spell in the morning mist until about 7 AM PST, then a breeze picks up and the leaves start to fall.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
