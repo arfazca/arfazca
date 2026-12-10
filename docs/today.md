@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 10:50 PM Pacific Standard Time (PST)** · Snowing heavily over the valley town until about 11:20 PM PST, then it turns into a snowstorm.
+**Now, 11 PM Pacific Standard Time (PST)** · Snowing heavily over the valley town until about 11:20 PM PST, then it turns into a snowstorm.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
