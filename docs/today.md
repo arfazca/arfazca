@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 1:40 AM Pacific Standard Time (PST)** · Snow showers passing through over the valley town until about 2 AM PST, then it thins out to a few flurries.
+**Now, 1:50 AM Pacific Standard Time (PST)** · Snow showers passing through over the valley town for a few more minutes, then it thins out to a few flurries.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
