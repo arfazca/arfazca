@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 11:20 AM Pacific Standard Time (PST)** · Leaves flying in a hard wind with the branches nearly bare for a few more minutes, then the wind eases back to a breeze.
+**Now, 11:30 AM Pacific Standard Time (PST)** · Leaves drifting down in a breeze with the branches nearly bare until about noon PST, then the wind gets up and sends the leaves flying.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
