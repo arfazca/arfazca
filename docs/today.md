@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 12:40 AM Pacific Standard Time (PST)** · Snowing heavily with the moon breaking through until about 1 AM PST, then it eases back to steady snow.
+**Now, 12:50 AM Pacific Standard Time (PST)** · Snowing heavily with the moon breaking through for a few more minutes, then it eases back to steady snow.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
