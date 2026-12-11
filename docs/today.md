@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 3:20 AM Pacific Standard Time (PST)** · A few flurries with the moon breaking through for a few more minutes, then the flurries stop but it stays overcast.
+**Now, 3:30 AM Pacific Standard Time (PST)** · Overcast until about 3:50 AM PST, then the cloud starts to break up.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
