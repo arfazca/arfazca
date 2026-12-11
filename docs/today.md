@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 11:20 PM Pacific Standard Time (PST)** · Snow showers passing through with the moon breaking through until about 11:50 PM PST, then the showers merge into steady snow.
+**Now, 11:30 PM Pacific Standard Time (PST)** · Snow showers passing through with the moon breaking through until about 11:50 PM PST, then the showers merge into steady snow.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
