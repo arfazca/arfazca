@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 4:20 AM Pacific Standard Time (PST)** · Overcast until about 4:40 AM PST, then the cloud starts to break up.
+**Now, 4:30 AM Pacific Standard Time (PST)** · Overcast for a few more minutes, then the cloud starts to break up.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
