@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 9:20 PM Pacific Standard Time (PST)** · Storming, with a downpour and lightning for a few more minutes, then the storm pulls back into the distance.
+**Now, 9:30 PM Pacific Standard Time (PST)** · Raining, with thunder in the distance until about 9:50 PM PST, then the storm arrives overhead.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
