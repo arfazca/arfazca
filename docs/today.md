@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 12:20 PM Pacific Standard Time (PST)** · Leaves drifting down in a breeze among the gold larches for a few more minutes, then the breeze drops and the air goes still.
+**Now, 12:30 PM Pacific Standard Time (PST)** · A still autumn spell among the gold larches until about 12:50 PM PST, then a breeze picks up and the leaves start to fall.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
