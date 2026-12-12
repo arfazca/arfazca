@@ -1,12 +1,12 @@
-# Friday, December 11, 2026
+# Saturday, December 12, 2026
 
 Today's weather over the banner.
 
-**Now, 11:50 PM Pacific Standard Time (PST)** · A few flurries with the aurora low over the lamps through to midnight PST.
+**Now, midnight Pacific Standard Time (PST)** · Snow showers passing through with the aurora low over the lamps until about 12:20 AM PST, then the showers merge into steady snow.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
   <img width="100%" alt="Today's weather through the day" src="https://arfazca-banner.arfazhussain.workers.dev/today-light.svg" />
 </picture>
 
-Snow to start the day, heavy at times. The sky clears around 3:50 AM PST. Autumn leaves begin to fall around 8:30 AM PST, windblown at times, with mist over the hills. Rain moves in around 1:40 PM PST, heavy at times. Thunderstorms follow from about 6:10 PM PST.
+Snow to start the day, heavy at times. The sky clears around 4:40 AM PST. Autumn leaves begin to fall around 9:30 AM PST, windblown at times. Rain moves in around 2:50 PM PST, heavy at times. Thunderstorms follow from about 7:10 PM PST.
