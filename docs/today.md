@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 3:40 AM Pacific Standard Time (PST)** · Snowing heavily in still air until about 4:10 AM PST, then it eases back to steady snow.
+**Now, 3:50 AM Pacific Standard Time (PST)** · Snowing heavily in still air until about 4:10 AM PST, then it eases back to steady snow.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
