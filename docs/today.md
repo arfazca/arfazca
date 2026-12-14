@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 3:40 PM Pacific Standard Time (PST)** · Leaves drifting down in a breeze with the branches nearly bare for a few more minutes, then the breeze drops and the air goes still.
+**Now, 3:50 PM Pacific Standard Time (PST)** · A still autumn spell with the branches nearly bare until about 4:20 PM PST, then cloud covers the sky.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
