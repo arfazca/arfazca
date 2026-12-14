@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 4:10 PM Pacific Standard Time (PST)** · A still autumn spell with the branches nearly bare for a few more minutes, then cloud covers the sky.
+**Now, 4:20 PM Pacific Standard Time (PST)** · Overcast until about 4:40 PM PST, then it starts to drizzle.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
