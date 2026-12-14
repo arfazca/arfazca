@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 1:30 AM Pacific Standard Time (PST)** · Drizzling for a few more minutes, then the drizzle stops but it stays overcast.
+**Now, 1:40 AM Pacific Standard Time (PST)** · Overcast until about 2 AM PST, then a few flurries start to drift down.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
