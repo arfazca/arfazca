@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 5:20 AM Pacific Standard Time (PST)** · A few flurries under amber lamplight until about 5:40 AM PST, then the flurries thicken into snow showers.
+**Now, 5:30 AM Pacific Standard Time (PST)** · A few flurries under amber lamplight for a few more minutes, then the flurries thicken into snow showers.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
