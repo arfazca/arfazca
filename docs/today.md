@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 2:30 PM Pacific Standard Time (PST)** · Leaves flying in a hard wind among the gold larches until about 2:50 PM PST, then the wind eases back to a breeze.
+**Now, 2:40 PM Pacific Standard Time (PST)** · Leaves flying in a hard wind among the gold larches for a few more minutes, then the wind eases back to a breeze.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
