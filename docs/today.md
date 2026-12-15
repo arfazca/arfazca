@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 6:40 AM Pacific Standard Time (PST)** · Snow showers passing through in a hard crosswind until about 7 AM PST, then it thins out to a few flurries.
+**Now, 6:50 AM Pacific Standard Time (PST)** · Snow showers passing through in a hard crosswind for a few more minutes, then it thins out to a few flurries.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
