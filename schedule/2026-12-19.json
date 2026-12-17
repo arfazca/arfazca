@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-19",
+ "tz": "America/Vancouver",
+ "day": {
+  "dow": "saturday",
+  "md": "december 19",
+  "year": "2026",
+  "uptime": "24 years, 6 months, 4 days"
+ },
+ "segments": [
+  {
+   "start": 0,
+   "end": 30,
+   "state": "rain",
+   "variant": 2
+  },
+  {
+   "start": 30,
+   "end": 50,
+   "state": "drizzle",
+   "variant": 2
+  },
+  {
+   "start": 50,
+   "end": 80,
+   "state": "rain",
+   "variant": 2
+  },
+  {
+   "start": 80,
+   "end": 100,
+   "state": "thunder",
+   "variant": 2
+  },
+  {
+   "start": 100,
+   "end": 130,
+   "state": "storm",
+   "variant": 2
+  },
+  {
+   "start": 130,
+   "end": 150,
+   "state": "thunder",
+   "variant": 2
+  },
+  {
+   "start": 150,
+   "end": 180,
+   "state": "storm",
+   "variant": 2
+  },
+  {
+   "start": 180,
+   "end": 200,
+   "state": "thunder",
+   "variant": 2
+  },
+  {
+   "start": 200,
+   "end": 240,
+   "state": "storm",
+   "variant": 2
+  },
+  {
+   "start": 240,
+   "end": 260,
+   "state": "thunder",
+   "variant": 2
+  },
+  {
+   "start": 260,
+   "end": 290,
+   "state": "storm",
+   "variant": 2
+  },
+  {
+   "start": 290,
+   "end": 310,
+   "state": "thunder",
+   "variant": 2
+  },
+  {
+   "start": 310,
+   "end": 340,
+   "state": "storm",
+   "variant": 2
+  },
+  {
+   "start": 340,
+   "end": 360,
+   "state": "thunder",
+   "variant": 2
+  },
+  {
+   "start": 360,
+   "end": 380,
+   "state": "rain",
+   "variant": 2
+  },
+  {
+   "start": 380,
+   "end": 390,
+   "state": "drizzle",
+   "variant": 2
+  },
+  {
+   "start": 390,
+   "end": 410,
+   "state": "cloudy",
+   "variant": 2
+  },
+  {
+   "start": 410,
+   "end": 430,
+   "state": "flurries",
+   "variant": 12
+  },
+  {
+   "start": 430,
+   "end": 450,
+   "state": "showers",
+   "variant": 12
+  },
+  {
+   "start": 450,
+   "end": 480,
+   "state": "snow",
+   "variant": 12
+  },
+  {
+   "start": 480,
+   "end": 510,
+   "state": "showers",
+   "variant": 12
+  },
+  {
+   "start": 510,
+   "end": 550,
+   "state": "snow",
+   "variant": 12
+  },
+  {
+   "start": 550,
+   "end": 590,
+   "state": "heavy",
+   "variant": 12
+  },
+  {
+   "start": 590,
+   "end": 630,
+   "state": "snow",
+   "variant": 12
+  },
+  {
+   "start": 630,
+   "end": 660,
+   "state": "showers",
+   "variant": 12
+  },
+  {
+   "start": 660,
+   "end": 680,
+   "state": "flurries",
+   "variant": 12
+  },
+  {
+   "start": 680,
+   "end": 700,
+   "state": "cloudy",
+   "variant": 2
+  },
+  {
+   "start": 700,
+   "end": 720,
+   "state": "fair",
+   "variant": 2
+  },
+  {
+   "start": 720,
+   "end": 750,
+   "state": "clear",
+   "variant": 2
+  },
+  {
+   "start": 750,
+   "end": 760,
+   "state": "fair",
+   "variant": 5
+  },
+  {
+   "start": 760,
+   "end": 800,
+   "state": "clear",
+   "variant": 5
+  },
+  {
+   "start": 800,
+   "end": 820,
+   "state": "fair",
+   "variant": 8
+  },
+  {
+   "start": 820,
+   "end": 860,
+   "state": "clear",
+   "variant": 8
+  },
+  {
+   "start": 860,
+   "end": 880,
+   "state": "fair",
+   "variant": 8
+  },
+  {
+   "start": 880,
+   "end": 910,
+   "state": "clear",
+   "variant": 11
+  },
+  {
+   "start": 910,
+   "end": 930,
+   "state": "fair",
+   "variant": 11
+  },
+  {
+   "start": 930,
+   "end": 970,
+   "state": "clear",
+   "variant": 14
+  },
+  {
+   "start": 970,
+   "end": 990,
+   "state": "fair",
+   "variant": 14
+  },
+  {
+   "start": 990,
+   "end": 1010,
+   "state": "mellow",
+   "variant": 49
+  },
+  {
+   "start": 1010,
+   "end": 1030,
+   "state": "leaffall",
+   "variant": 49
+  },
+  {
+   "start": 1030,
+   "end": 1060,
+   "state": "windfall",
+   "variant": 49
+  },
+  {
+   "start": 1060,
+   "end": 1090,
+   "state": "leaffall",
+   "variant": 49
+  },
+  {
+   "start": 1090,
+   "end": 1130,
+   "state": "windfall",
+   "variant": 49
+  },
+  {
+   "start": 1130,
+   "end": 1160,
+   "state": "leaffall",
+   "variant": 49
+  },
+  {
+   "start": 1160,
+   "end": 1200,
+   "state": "windfall",
+   "variant": 49
+  },
+  {
+   "start": 1200,
+   "end": 1220,
+   "state": "leaffall",
+   "variant": 49
+  },
+  {
+   "start": 1220,
+   "end": 1250,
+   "state": "windfall",
+   "variant": 49
+  },
+  {
+   "start": 1250,
+   "end": 1270,
+   "state": "leaffall",
+   "variant": 49
+  },
+  {
+   "start": 1270,
+   "end": 1280,
+   "state": "mellow",
+   "variant": 49
+  },
+  {
+   "start": 1280,
+   "end": 1300,
+   "state": "cloudy",
+   "variant": 12
+  },
+  {
+   "start": 1300,
+   "end": 1320,
+   "state": "drizzle",
+   "variant": 12
+  },
+  {
+   "start": 1320,
+   "end": 1350,
+   "state": "rain",
+   "variant": 12
+  },
+  {
+   "start": 1350,
+   "end": 1370,
+   "state": "drizzle",
+   "variant": 12
+  },
+  {
+   "start": 1370,
+   "end": 1400,
+   "state": "rain",
+   "variant": 12
+  },
+  {
+   "start": 1400,
+   "end": 1420,
+   "state": "downpour",
+   "variant": 12
+  },
+  {
+   "start": 1420,
+   "end": 1440,
+   "state": "rain",
+   "variant": 12
+  }
+ ]
+}
