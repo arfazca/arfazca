@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 5:40 AM Pacific Standard Time (PST)** · A few flurries with the aurora low over the lamps until about 6 AM PST, then the flurries thicken into snow showers.
+**Now, 5:50 AM Pacific Standard Time (PST)** · A few flurries with the aurora low over the lamps for a few more minutes, then the flurries thicken into snow showers.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
