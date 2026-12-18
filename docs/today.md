@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 7 AM Pacific Standard Time (PST)** · Snow showers passing through with the aurora low over the lamps for a few more minutes, then the showers merge into steady snow.
+**Now, 7:10 AM Pacific Standard Time (PST)** · Snowing steadily with the aurora low over the lamps until about 7:40 AM PST, then it breaks up into passing snow showers.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
