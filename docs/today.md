@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 4:20 PM Pacific Standard Time (PST)** · Fair, with some cloud for a few more minutes, then the autumn colours come out.
+**Now, 4:30 PM Pacific Standard Time (PST)** · A still autumn spell under a windswept sky until about 4:50 PM PST, then a breeze picks up and the leaves start to fall.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
