@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 8:10 PM Pacific Standard Time (PST)** · A still autumn spell among the gold larches until about 8:30 PM PST, then cloud covers the sky.
+**Now, 8:20 PM Pacific Standard Time (PST)** · A still autumn spell among the gold larches for a few more minutes, then cloud covers the sky.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
