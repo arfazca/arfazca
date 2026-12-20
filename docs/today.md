@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 6:30 AM Pacific Standard Time (PST)** · Raining, with thunder in the distance until about 6:50 AM PST, then the thunder fades, still raining.
+**Now, 6:40 AM Pacific Standard Time (PST)** · Raining, with thunder in the distance for a few more minutes, then the thunder fades, still raining.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
