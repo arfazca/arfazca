@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 7:30 PM Pacific Standard Time (PST)** · Leaves flying in a hard wind under a windswept sky until about 8 PM PST, then the wind eases back to a breeze.
+**Now, 7:40 PM Pacific Standard Time (PST)** · Leaves flying in a hard wind under a windswept sky until about 8 PM PST, then the wind eases back to a breeze.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
