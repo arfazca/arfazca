@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 8:20 PM Pacific Standard Time (PST)** · A still autumn spell with the branches nearly bare until about 8:40 PM PST, then a breeze picks up and the leaves start to fall.
+**Now, 8:30 PM Pacific Standard Time (PST)** · A still autumn spell with the branches nearly bare for a few more minutes, then a breeze picks up and the leaves start to fall.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
