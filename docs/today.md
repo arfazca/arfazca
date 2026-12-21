@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 10:50 AM Pacific Standard Time (PST)** · Snowing steadily in a hard crosswind until about 11:20 AM PST, then it comes down heavier.
+**Now, 11 AM Pacific Standard Time (PST)** · Snowing steadily in a hard crosswind until about 11:20 AM PST, then it comes down heavier.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
