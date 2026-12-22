@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 1:20 PM Pacific Standard Time (PST)** · A few flurries over the valley town for a few more minutes, then the flurries thicken into snow showers.
+**Now, 1:30 PM Pacific Standard Time (PST)** · Snow showers passing through over the valley town until about 2 PM PST, then it thins out to a few flurries.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
