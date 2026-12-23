@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, midnight Pacific Standard Time (PST)** · A still autumn spell under a windswept sky until about 12:20 AM PST, then cloud covers the sky.
+**Now, 12:10 AM Pacific Standard Time (PST)** · A still autumn spell under a windswept sky for a few more minutes, then cloud covers the sky.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
