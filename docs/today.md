@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 10:20 AM Pacific Standard Time (PST)** · Overcast until about 10:40 AM PST, then a few flurries start to drift down.
+**Now, 10:30 AM Pacific Standard Time (PST)** · Overcast for a few more minutes, then a few flurries start to drift down.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
