@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 12:50 PM Pacific Standard Time (PST)** · Snowing heavily with the aurora low over the lamps until about 1:10 PM PST, then it eases back to steady snow.
+**Now, 1 PM Pacific Standard Time (PST)** · Snowing heavily with the aurora low over the lamps for a few more minutes, then it eases back to steady snow.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
