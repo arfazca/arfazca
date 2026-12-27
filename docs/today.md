@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 3:20 AM Pacific Standard Time (PST)** · Leaves drifting down in a breeze with the branches nearly bare until about 3:50 AM PST, then the breeze drops and the air goes still.
+**Now, 3:30 AM Pacific Standard Time (PST)** · Leaves drifting down in a breeze with the branches nearly bare until about 3:50 AM PST, then the breeze drops and the air goes still.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
