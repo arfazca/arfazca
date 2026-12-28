@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 4:30 AM Pacific Standard Time (PST)** · Leaves drifting down in a breeze among the gold larches until about 5 AM PST, then the breeze drops and the air goes still.
+**Now, 4:40 AM Pacific Standard Time (PST)** · Leaves drifting down in a breeze among the gold larches until about 5 AM PST, then the breeze drops and the air goes still.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
