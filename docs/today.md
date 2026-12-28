@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 7:20 PM Pacific Standard Time (PST)** · A few flurries in a hard crosswind until about 7:40 PM PST, then the flurries stop but it stays overcast.
+**Now, 7:30 PM Pacific Standard Time (PST)** · A few flurries in a hard crosswind for a few more minutes, then the flurries stop but it stays overcast.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
