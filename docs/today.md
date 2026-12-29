@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 1:30 AM Pacific Standard Time (PST)** · A still autumn spell under a windswept sky until about 1:50 AM PST, then a breeze picks up and the leaves start to fall.
+**Now, 1:40 AM Pacific Standard Time (PST)** · A still autumn spell under a windswept sky for a few more minutes, then a breeze picks up and the leaves start to fall.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
