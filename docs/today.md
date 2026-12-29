@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 8 PM Pacific Standard Time (PST)** · A few flurries over the valley town until about 8:20 PM PST, then the flurries stop but it stays overcast.
+**Now, 8:20 PM Pacific Standard Time (PST)** · Overcast until about 8:40 PM PST, then the cloud starts to break up.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
