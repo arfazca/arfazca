@@ -1,12 +1,12 @@
-# Tuesday, December 29, 2026
+# Wednesday, December 30, 2026
 
 Today's weather over the banner.
 
-**Now, 11:50 PM Pacific Standard Time (PST)** · Clear through to midnight PST.
+**Now, midnight Pacific Standard Time (PST)** · Clear until about 12:30 AM PST, then some cloud drifts in.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
   <img width="100%" alt="Today's weather through the day" src="https://arfazca-banner.arfazhussain.workers.dev/today-light.svg" />
 </picture>
 
-Clear skies to start the day. Autumn leaves begin to fall around 1:30 AM PST, windblown at times, with mist over the hills. Rain moves in around 6:40 AM PST, heavy at times. Thunderstorms follow from about 11:10 AM PST. Snow arrives around 4:50 PM PST, heavy at times. The sky clears again around 9:40 PM PST, and it stays clear until midnight PST.
+Clear skies to start the day. Autumn leaves begin to fall around 2:30 AM PST, windblown at times, with mist over the hills. Rain moves in around 7:40 AM PST, heavy at times. Thunderstorms follow from about 12:10 PM PST. Snow arrives around 5:50 PM PST, heavy at times. The sky clears again around 10:30 PM PST, and it stays clear until midnight PST.
