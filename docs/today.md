@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 7:50 AM Pacific Standard Time (PST)** · A still autumn spell in the morning mist until about 8:10 AM PST, then cloud covers the sky.
+**Now, 8 AM Pacific Standard Time (PST)** · A still autumn spell in the morning mist for a few more minutes, then cloud covers the sky.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
