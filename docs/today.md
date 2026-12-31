@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 9:50 PM Pacific Standard Time (PST)** · A few flurries with the aurora low over the lamps until about 10:10 PM PST, then the flurries stop but it stays overcast.
+**Now, 10 PM Pacific Standard Time (PST)** · A few flurries with the aurora low over the lamps for a few more minutes, then the flurries stop but it stays overcast.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
