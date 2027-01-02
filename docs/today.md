@@ -1,12 +1,12 @@
-# Friday, January 1, 2027
+# Saturday, January 2, 2027
 
 Today's weather over the banner.
 
-**Now, 11:50 PM Pacific Standard Time (PST)** · Snow showers passing through under amber lamplight through to midnight PST.
+**Now, midnight Pacific Standard Time (PST)** · Snow showers passing through under amber lamplight for a few more minutes, then it thins out to a few flurries.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
   <img width="100%" alt="Today's weather through the day" src="https://arfazca-banner.arfazhussain.workers.dev/today-light.svg" />
 </picture>
 
-Clear skies to start the day. Autumn leaves begin to fall around 4:30 AM PST, with mist over the hills. Rain moves in around 9:40 AM PST, heavy at times. Thunderstorms follow from about 2:10 PM PST. Snow arrives around 7:50 PM PST, building to a snowstorm, and it keeps snowing until midnight PST.
+The sky clears around 12:50 AM PST. Autumn leaves begin to fall around 5:30 AM PST, with mist over the hills. Rain moves in around 10:40 AM PST, heavy at times. Thunderstorms follow from about 3:10 PM PST. Snow arrives around 8:40 PM PST, building to a snowstorm, and it keeps snowing until midnight PST.
