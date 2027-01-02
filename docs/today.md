@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 9:50 PM Pacific Standard Time (PST)** · A snowstorm, with wind and whiteout for a few more minutes, then the snowstorm moves on, still snowing hard.
+**Now, 10 PM Pacific Standard Time (PST)** · Snowing heavily under amber lamplight until about 10:30 PM PST, then it turns into a snowstorm.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
