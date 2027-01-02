@@ -2,7 +2,7 @@
 
 Today's weather over the banner.
 
-**Now, 8:50 PM Pacific Standard Time (PST)** · Snowing steadily under amber lamplight for a few more minutes, then it comes down heavier.
+**Now, 9 PM Pacific Standard Time (PST)** · Snowing heavily under amber lamplight until about 9:30 PM PST, then it turns into a snowstorm.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://arfazca-banner.arfazhussain.workers.dev/today-dark.svg" />
